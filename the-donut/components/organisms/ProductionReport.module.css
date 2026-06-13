@@ -1,0 +1,59 @@
+.container {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.25rem;
+  gap: 1rem;
+}
+
+.title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 0.85rem;
+  color: #6b7280;
+  margin: 0.25rem 0 0 0;
+}
+
+.totalBadge {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #fdf2f8;
+  border: 1px solid #fce7f3;
+  padding: 0.5rem 1rem;
+  border-radius: 0.75rem;
+  min-width: 4rem;
+}
+
+.totalLabel {
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #be185d;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.totalNumber {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #ec4899;
+  line-height: 1;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.75rem;
+}

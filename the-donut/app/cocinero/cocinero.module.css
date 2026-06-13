@@ -5,20 +5,7 @@
 }
 
 .body {
-  padding: 2rem 1.5rem;
+  padding: 1.5rem;
   max-width: 1280px;
   margin: 0 auto;
-}
-
-.bodyTitle {
-  font-size: 1.5rem;
-  font-weight: 700;
-  margin-bottom: 0.5rem;
-  color: #1f2937;
-}
-
-.bodyText {
-  font-size: 0.95rem;
-  color: #6b7280;
-  line-height: 1.5;
 }

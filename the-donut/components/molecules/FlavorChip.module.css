@@ -1,0 +1,30 @@
+.chip {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.75rem 0.5rem;
+  border-radius: 0.75rem;
+  border: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-family: inherit;
+}
+
+.chip:hover {
+  transform: translateY(-2px);
+}
+
+.selected {
+  font-weight: 700;
+}
+
+.emoji {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.name {
+  font-size: 0.8rem;
+  color: #1f2937;
+}
