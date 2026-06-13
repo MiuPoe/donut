@@ -1,0 +1,13 @@
+.badge {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.especial { background-color: #fce7f3; color: #be185d; }
+.normal { background-color: #fef3c7; color: #92400e; }
+.prepagado { background-color: #10b981; color: white; }
+.cobrar { background-color: #f97316; color: white; }
+.entregado { background-color: #d1fae5; color: #065f46; }

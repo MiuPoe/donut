@@ -1,0 +1,32 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #fafafa;
+  transition: background-color 0.2s ease;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  max-width: 540px;
+  margin: 0 auto;
+  width: 100%;
+  background-color: white;
+  min-height: 100vh;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.05);
+  transition: background-color 0.2s ease;
+}
+
+@media (max-width: 900px) {
+  .content { max-width: 100%; box-shadow: none; }
+}
+
+:global([data-theme="dark"]) .layout {
+  background-color: #0f0a1a;
+}
+
+:global([data-theme="dark"]) .content {
+  background-color: #1a1625;
+}

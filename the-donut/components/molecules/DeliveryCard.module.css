@@ -1,0 +1,55 @@
+.card {
+  display: flex;
+  gap: 0.75rem;
+  background-color: white;
+  padding: 0.875rem 1rem;
+  border-radius: 0.875rem;
+  border: 1px solid #f3f4f6;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+.numberCircle {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 9999px;
+  background-color: #ec4899;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.8rem;
+  flex-shrink: 0;
+}
+.numberCircleDone {
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 9999px;
+  background-color: #22c55e;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.body { flex: 1; display: flex; flex-direction: column; gap: 0.4rem; min-width: 0; }
+.header { display: flex; flex-wrap: wrap; gap: 0.4rem; align-items: center; }
+.id { font-weight: 700; color: #1f2937; font-size: 0.85rem; }
+.clientName { margin: 0; font-size: 1rem; font-weight: 700; color: #1f2937; }
+.address { display: flex; align-items: center; gap: 0.3rem; font-size: 0.78rem; color: #6b7280; }
+
+:global([data-theme="dark"]) .card {
+  background-color: #2a2438;
+  border-color: #3a3148;
+}
+:global([data-theme="dark"]) .id,
+:global([data-theme="dark"]) .clientName {
+  color: #f3f4f6;
+}
+:global([data-theme="dark"]) .address {
+  color: #9ca3af;
+}

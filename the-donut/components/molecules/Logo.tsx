@@ -2,7 +2,7 @@ import styles from "./Logo.module.css";
 
 interface LogoProps {
   className?: string;
-  theme?: "dark" | "light";
+  theme?: "dark" | "light" | "white";
 }
 
 export function Logo({ className = "", theme = "dark" }: LogoProps) {

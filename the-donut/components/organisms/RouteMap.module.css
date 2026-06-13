@@ -1,0 +1,30 @@
+.container {
+  background-color: white;
+  border-radius: 1rem;
+  padding: 1rem;
+  border: 1px solid #f3f4f6;
+  margin: -1.25rem 1rem 0;
+  position: relative;
+  z-index: 2;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.04);
+}
+.title { font-size: 0.9rem; font-weight: 700; color: #1f2937; margin: 0 0 0.5rem; }
+.mapBox { background-color: #fafafa; border-radius: 0.625rem; padding: 0.5rem; margin-bottom: 0.75rem; }
+.svg { width: 100%; height: auto; display: block; }
+.lostButton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  background-color: white;
+  color: #ec4899;
+  border: 2px solid #ec4899;
+  border-radius: 9999px;
+  padding: 0.65rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+.lostButton:hover { background-color: #fce7f3; }

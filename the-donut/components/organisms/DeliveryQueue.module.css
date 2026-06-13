@@ -1,0 +1,6 @@
+.queue { padding: 1.25rem; }
+.header { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 0.875rem; }
+.title { font-size: 1rem; font-weight: 700; color: #1f2937; margin: 0; }
+.count { font-size: 0.78rem; color: #ec4899; font-weight: 600; }
+.list { display: flex; flex-direction: column; gap: 0.6rem; }
+.empty { color: #6b7280; text-align: center; padding: 1.5rem 0; font-size: 0.9rem; }

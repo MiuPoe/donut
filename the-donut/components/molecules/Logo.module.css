@@ -1,9 +1,4 @@
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-}
-
+.logo { display: flex; align-items: center; gap: 0.5rem; }
 .icon {
   position: relative;
   width: 2.5rem;
@@ -14,35 +9,20 @@
   align-items: center;
   justify-content: center;
 }
+.iconInner { width: 0.75rem; height: 0.75rem; border-radius: 9999px; }
+.text { display: flex; flex-direction: column; line-height: 1.1; }
+.title { font-weight: 700; font-size: 1.125rem; }
+.subtitle { font-size: 0.625rem; letter-spacing: 0.3em; }
 
-.iconInner {
-  width: 0.75rem;
-  height: 0.75rem;
-  border-radius: 9999px;
-}
-
-.text {
-  display: flex;
-  flex-direction: column;
-  line-height: 1.1;
-}
-
-.title {
-  font-weight: 700;
-  font-size: 1.125rem;
-}
-
-.subtitle {
-  font-size: 0.625rem;
-  letter-spacing: 0.3em;
-}
-
-/* Tema oscuro (login) */
 .dark .iconInner { background-color: #1a1625; }
 .dark .title { color: #ffffff; }
 .dark .subtitle { color: #c4b5fd; }
 
-/* Tema claro (cocinero) */
 .light .iconInner { background-color: #ffffff; }
 .light .title { color: #1f2937; }
 .light .subtitle { color: #ec4899; }
+
+.white .icon { background-color: rgba(255, 255, 255, 0.25); }
+.white .iconInner { background-color: #ffffff; }
+.white .title { color: #ffffff; }
+.white .subtitle { color: rgba(255, 255, 255, 0.7); }
