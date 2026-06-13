@@ -1,0 +1,18 @@
+.badge {
+  display: inline-block;
+  padding: 0.15rem 0.45rem;
+  border-radius: 0.3rem;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.bajo {
+  background-color: #fef3c7;
+  color: #b45309;
+}
+
+.agotado {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}

@@ -1,0 +1,27 @@
+.button {
+  width: 100%;
+  padding: 0.55rem;
+  border: none;
+  border-radius: 0.625rem;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: white;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+.button:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.button:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.button:disabled {
+  cursor: default;
+}
+
+.pendiente { background-color: #f97316; }
+.preparacion { background-color: #4f9ee8; }
+.completado { background-color: #22c55e; }

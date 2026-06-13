@@ -1,0 +1,27 @@
+.pill {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem 0.4rem;
+  border-radius: 0.625rem;
+  flex: 1;
+  color: white;
+}
+
+.count {
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.label {
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  margin-top: 0.15rem;
+}
+
+.agotado { background-color: #ef4444; }
+.bajo { background-color: #f97316; }
+.ok { background-color: #22c55e; }

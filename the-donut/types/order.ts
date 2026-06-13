@@ -1,7 +1,7 @@
 export type OrderStatus = "pendiente" | "preparacion" | "completado";
 
 export interface OrderItem {
-  donutFlavor: string;
+  flavorName: string;
   quantity: number;
 }
 
